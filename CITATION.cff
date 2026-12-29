@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use the statistical analysis, please cite the published study."
+title: "Quantum Autoencoders for Network Anomaly Detection — Statistical Analysis"
+authors:
+  - family-names: "Altay"
+    given-names: "Gönül"
+    orcid: "https://orcid.org/0000-0002-7251-4487"
+  - family-names: "Küçüksille"
+    given-names: "Ecir Uğur"
+preferred-citation:
+  type: article
+  title: "Quantum Autoencoders for Network Anomaly Detection: A Comparative Benchmark with Classical Methods"
+  authors:
+    - family-names: "Altay"
+      given-names: "Gönül"
+    - family-names: "Küçüksille"
+      given-names: "Ecir Uğur"
+  journal: "Electronics"
+  year: 2026
+  volume: 15
+  issue: 19
+  doi: "10.3390/electronics15194506"
+  url: "https://doi.org/10.3390/electronics15194506"
